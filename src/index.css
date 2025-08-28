@@ -1,0 +1,233 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Healthcare Privacy Intelligence Platform Design System
+All colors MUST be HSL for proper theming support.
+*/
+
+@layer base {
+  :root {
+    /* Base Colors - Healthcare Professional Theme */
+    --background: 210 20% 98%;
+    --foreground: 210 12% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 12% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 12% 16%;
+
+    /* Primary - Medical Blue */
+    --primary: 210 80% 42%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 210 80% 55%;
+
+    /* Secondary - Healthcare Accent */
+    --secondary: 210 25% 95%;
+    --secondary-foreground: 210 12% 16%;
+
+    --muted: 210 20% 95%;
+    --muted-foreground: 210 8% 46%;
+
+    --accent: 168 70% 88%;
+    --accent-foreground: 168 80% 15%;
+
+    --destructive: 0 75% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 88%;
+    --input: 210 20% 92%;
+    --ring: 210 80% 42%;
+
+    /* Privacy Status Colors */
+    --privacy-safe: 142 69% 45%;
+    --privacy-safe-foreground: 0 0% 100%;
+    --privacy-safe-bg: 142 69% 95%;
+
+    --privacy-medium: 38 95% 62%;
+    --privacy-medium-foreground: 0 0% 100%;
+    --privacy-medium-bg: 38 95% 95%;
+
+    --privacy-critical: 0 75% 60%;
+    --privacy-critical-foreground: 0 0% 100%;
+    --privacy-critical-bg: 0 75% 95%;
+
+    --warning: 38 95% 62%;
+    --warning-foreground: 0 0% 100%;
+    --error: 0 75% 60%;
+    --error-foreground: 0 0% 100%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(210 80% 42%), hsl(210 80% 55%));
+    --gradient-safe: linear-gradient(135deg, hsl(142 69% 45%), hsl(142 69% 55%));
+    --gradient-warning: linear-gradient(135deg, hsl(38 95% 62%), hsl(38 95% 72%));
+    --gradient-critical: linear-gradient(135deg, hsl(0 75% 60%), hsl(0 75% 70%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 20% 98%));
+
+    /* Shadows */
+    --shadow-soft: 0 2px 8px -2px hsl(210 20% 20% / 0.08);
+    --shadow-medium: 0 4px 16px -4px hsl(210 20% 20% / 0.12);
+    --shadow-strong: 0 8px 32px -8px hsl(210 20% 20% / 0.16);
+    --shadow-glow: 0 0 24px hsl(210 80% 42% / 0.15);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 24% 9%;
+    --foreground: 210 20% 95%;
+
+    --card: 210 20% 12%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 210 20% 12%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 210 80% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 210 80% 65%;
+
+    --secondary: 210 20% 18%;
+    --secondary-foreground: 210 20% 85%;
+
+    --muted: 210 20% 15%;
+    --muted-foreground: 210 10% 65%;
+
+    --accent: 168 70% 25%;
+    --accent-foreground: 168 70% 85%;
+
+    --destructive: 0 75% 65%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 20%;
+    --input: 210 20% 18%;
+    --ring: 210 80% 55%;
+
+    /* Dark mode privacy colors */
+    --privacy-safe: 142 69% 55%;
+    --privacy-safe-bg: 142 69% 15%;
+    --privacy-medium: 38 95% 72%;
+    --privacy-medium-bg: 38 95% 15%;
+    --privacy-critical: 0 75% 70%;
+    --privacy-critical-bg: 0 75% 15%;
+
+    --warning: 38 95% 72%;
+    --error: 0 75% 70%;
+
+    /* Dark gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(210 80% 45%), hsl(210 80% 60%));
+    --gradient-safe: linear-gradient(135deg, hsl(142 69% 50%), hsl(142 69% 60%));
+    --gradient-warning: linear-gradient(135deg, hsl(38 95% 67%), hsl(38 95% 77%));
+    --gradient-critical: linear-gradient(135deg, hsl(0 75% 65%), hsl(0 75% 75%));
+    --gradient-card: linear-gradient(145deg, hsl(210 20% 12%), hsl(210 20% 15%));
+
+    --shadow-soft: 0 2px 8px -2px hsl(210 24% 5% / 0.4);
+    --shadow-medium: 0 4px 16px -4px hsl(210 24% 5% / 0.5);
+    --shadow-strong: 0 8px 32px -8px hsl(210 24% 5% / 0.6);
+    --shadow-glow: 0 0 24px hsl(210 80% 55% / 0.25);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  }
+
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-safe {
+    background: var(--gradient-safe);
+  }
+  
+  .gradient-warning {
+    background: var(--gradient-warning);
+  }
+  
+  .gradient-critical {
+    background: var(--gradient-critical);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-strong {
+    box-shadow: var(--shadow-strong);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* Privacy Badge Variants */
+  .privacy-badge-safe {
+    @apply inline-flex items-center px-2 py-1 text-xs font-medium rounded-full;
+    background: hsl(var(--privacy-safe-bg));
+    color: hsl(var(--privacy-safe));
+  }
+
+  .privacy-badge-medium {
+    @apply inline-flex items-center px-2 py-1 text-xs font-medium rounded-full;
+    background: hsl(var(--privacy-medium-bg));
+    color: hsl(var(--privacy-medium));
+  }
+
+  .privacy-badge-critical {
+    @apply inline-flex items-center px-2 py-1 text-xs font-medium rounded-full;
+    background: hsl(var(--privacy-critical-bg));
+    color: hsl(var(--privacy-critical));
+  }
+
+  /* Animations */
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-fast {
+    transition: var(--transition-fast);
+  }
+}
